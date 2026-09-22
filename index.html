@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hassan Tahir — AI Product Builder</title>
+<title>Hassaan Tahir — AI Product Builder</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
@@ -132,7 +132,7 @@
 
   .hero-name {
     font-family: 'Orbitron', monospace;
-    font-size: clamp(52px, 9vw, 110px);
+    font-size: clamp(42px, 9vw, 110px);
     font-weight: 900; line-height: 0.9;
     color: #fff;
     opacity: 0; animation: fadeUp 0.8s 0.4s forwards;
@@ -520,38 +520,6 @@
   .contact-item:hover { border-color: var(--cyan); color: var(--cyan); }
   .contact-item-icon { color: var(--cyan); font-size: 16px; width: 20px; text-align: center; }
 
-  .contact-form { display: flex; flex-direction: column; gap: 16px; }
-  .form-group { display: flex; flex-direction: column; gap: 8px; }
-  .form-label {
-    font-family: 'Share Tech Mono', monospace; font-size: 11px;
-    color: var(--muted); letter-spacing: 2px; text-transform: uppercase;
-  }
-  .form-input {
-    background: var(--glass); border: 1px solid var(--glass-border);
-    padding: 14px 18px; color: var(--text); font-family: 'Rajdhani', sans-serif;
-    font-size: 15px; outline: none; transition: border-color 0.3s;
-    width: 100%;
-  }
-  .form-input:focus { border-color: var(--cyan); }
-  .form-input::placeholder { color: var(--muted); }
-  textarea.form-input { resize: vertical; min-height: 120px; }
-
-  .form-btn {
-    font-family: 'Share Tech Mono', monospace; font-size: 12px;
-    letter-spacing: 2px; padding: 16px; background: transparent;
-    border: 1px solid var(--cyan); color: var(--cyan);
-    cursor: none; position: relative; overflow: hidden;
-    transition: color 0.3s; text-transform: uppercase;
-  }
-  .form-btn::before {
-    content: ''; position: absolute; inset: 0;
-    background: var(--cyan); transform: translateY(101%);
-    transition: transform 0.3s ease;
-  }
-  .form-btn:hover { color: var(--bg); }
-  .form-btn:hover::before { transform: translateY(0); }
-  .form-btn span { position: relative; z-index: 1; }
-
   /* ── FOOTER ── */
   footer {
     border-top: 1px solid var(--glass-border);
@@ -601,6 +569,35 @@
     transition: opacity 0.7s ease, transform 0.7s ease;
   }
   .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── MOBILE RESPONSIVENESS ── */
+  @media (max-width: 768px) {
+    body { cursor: auto; }
+    #cursor, #cursor-ring { display: none !important; }
+    
+    nav { padding: 15px 20px; flex-direction: column; gap: 15px; }
+    nav ul { flex-wrap: wrap; justify-content: center; gap: 15px; }
+    
+    .section-wrap { padding: 0 20px; }
+    
+    #hero { padding: 140px 20px 80px; }
+    .hero-name { font-size: clamp(48px, 12vw, 80px); }
+    .hero-cta { flex-direction: column; width: 100%; gap: 15px; }
+    .btn-primary, .btn-secondary { width: 100%; text-align: center; cursor: pointer; }
+    
+    .about-grid, .contact-wrap { grid-template-columns: 1fr; gap: 40px; }
+    
+    .ai-flow { grid-template-columns: 1fr; padding: 30px 20px; gap: 15px; }
+    .ai-arrow { transform: rotate(90deg); margin: 10px 0; }
+    
+    .ai-manifesto { grid-template-columns: 1fr; gap: 25px; padding: 30px 20px; }
+    
+    .product-card { grid-template-columns: 1fr; gap: 25px; padding: 25px; }
+    
+    .skills-grid { grid-template-columns: 1fr; gap: 20px; }
+    
+    footer { flex-direction: column; text-align: center; gap: 15px; padding: 30px 20px; }
+  }
 </style>
 </head>
 <body>
@@ -611,7 +608,7 @@
 
 <!-- NAV -->
 <nav>
-  <a class="nav-logo" href="#"><span>H</span>ASSAN.T</a>
+  <a class="nav-logo" href="#"><span>H</span>ASSAAN.T</a>
   <ul>
     <li><a href="#about">About</a></li>
     <li><a href="#ai-builder">Method</a></li>
@@ -631,7 +628,7 @@
 
   <p class="hero-eyebrow">Available for Work — Faisalabad, Pakistan</p>
   <h1 class="hero-name">
-    <span class="glitch" data-text="HASSAN">HASSAN</span><br>
+    <span class="glitch" data-text="HASSAAN">HASSAAN</span><br>
     <span class="glitch" data-text="TAHIR">TAHIR</span>
   </h1>
   <p class="hero-title">AI Product Builder &nbsp;/&nbsp; SaaS Founder &nbsp;/&nbsp; Tech Specialist</p>
@@ -659,11 +656,11 @@
       <div class="about-terminal reveal">
         <div class="terminal-bar">
           <div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div>
-          <span class="terminal-title">hassan@zareaai ~ bash</span>
+          <span class="terminal-title">hassaan@zareaai ~ bash</span>
         </div>
         <div class="terminal-body">
           <div class="t-line"><span class="t-prompt">$</span><span class="t-cmd"> whoami</span></div>
-          <div class="t-out">Hassan Tahir — AI Product Builder</div>
+          <div class="t-out">Hassaan Tahir — AI Product Builder</div>
           <br>
           <div class="t-line"><span class="t-prompt">$</span><span class="t-cmd"> cat profile.json</span></div>
           <div class="t-out">{</div>
@@ -940,7 +937,7 @@
 
 <!-- FOOTER -->
 <footer>
-  <span class="footer-text">© 2025 Hassan Tahir — <span>ZareaAI Founder</span></span>
+  <span class="footer-text">© 2026 Hassaan Tahir — <span>ZareaAI Founder</span></span>
   <span class="footer-text">Built with <span>AI-augmented workflows</span> // Faisalabad, PK</span>
 </footer>
 
